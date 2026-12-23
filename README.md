@@ -1,3 +1,7 @@
-# ZynkDesk Monsoon PO Extractor — Updates
+# Sidhy Monsoon PO Extractor - updates
 
-Public update feed and installers. The app checks `releases/latest/download/update.txt` (RSA-signed).
+Setup files of Sidhy Monsoon PO Extractor. Download the newest version from **Releases**.
+
+This repository holds only signed release files, never source code.
+
+(c) 2026 Sidhy. All Rights Reserved.
